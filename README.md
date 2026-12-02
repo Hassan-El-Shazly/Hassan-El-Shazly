@@ -1,12 +1,10 @@
 <p align="center">
-  <img src="2-banner.png" alt="Banner with the name Hassan El Shazly and the title front-end developer" width="100%">
+  <img src="2-banner.png" alt="Hassan El Shazly, front-end developer" width="100%">
 </p>
 
 ## Hi, I'm Hassan 👋
 
 I'm a Computer Science student at Modern Academy in Cairo, Egypt. I build front-end pages and small apps with HTML, CSS, JavaScript and React, and I also work in C++. Building toward full-stack.
-
-I'm open to training and internship opportunities. You can find me on LinkedIn below.
 
 ## What I work with
 
@@ -28,5 +26,5 @@ Right now: JavaScript and React, one small project at a time.
 
 ## Find me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://hassan-el-shazly.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://hassan-el-shazly.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-el-shazly-b2852234b)
