@@ -4,7 +4,7 @@
 
 ## Hi, I'm Hassan 👋
 
-I'm a Computer Science student at Modern Academy in Cairo, Egypt. I build front-end pages and small apps with HTML, CSS, JavaScript and React, and I also work in C++. Building toward full-stack.
+Front-end developer in Cairo. I build responsive interfaces with HTML, CSS and JavaScript, and I'm moving my projects to React. Computer Science student at Modern Academy, heading toward full-stack.
 
 ## What I work with
 
@@ -15,16 +15,27 @@ I'm a Computer Science student at Modern Academy in Cairo, Egypt. I build front-
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Projects
+## Featured project
+
+**[Masrouf El Beit - مصروف البيت](https://hassan-el-shazly.github.io/masrouf-elbeet/)** ([code](https://github.com/Hassan-El-Shazly/masrouf-elbeet))
+
+A home expense tracker in Egyptian Arabic, built for my family. Quick entry by category, daily and monthly totals, a borrowing record, a 6-digit PIN, and it keeps working offline once installed. React, localStorage and a service worker in one page.
+
+![Masrouf El Beit main screen](masrouf.png)
+
+## More projects
 
 - **[Portfolio](https://hassan-el-shazly.github.io)** - my personal site: dark and light themes, CSS animations, responsive down to phone width. [code](https://github.com/Hassan-El-Shazly/Hassan-El-Shazly.github.io)
 - **[Study Planner](https://hassan-el-shazly.github.io/study-planner/)** - spreads your study hours across the days before your exams, in English or Arabic. [code](https://github.com/Hassan-El-Shazly/study-planner)
 - **[Restaurant landing page](https://hassan-el-shazly.github.io/restaurant-landing/)** - responsive page with CSS animations, a printed-menu layout and a booking form. [code](https://github.com/Hassan-El-Shazly/restaurant-landing)
 - **[Product landing page](https://hassan-el-shazly.github.io/product-landing/)** - a fictional soda brand with a CSS-only can and a flavor switcher. [code](https://github.com/Hassan-El-Shazly/product-landing)
 
-Right now: JavaScript and React, one small project at a time.
+## Now
+
+- Practising JavaScript every week in [js-practice](https://github.com/Hassan-El-Shazly/js-practice).
+- Next up: a React app with a real project structure (Vite, components) instead of single pages.
 
 ## Find me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://hassan-el-shazly.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-el-shazly-b2852234b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-el-shazly)
