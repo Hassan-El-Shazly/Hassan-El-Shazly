@@ -1,4 +1,4 @@
-![](2-banner.png)
+![](banner.png)
 
 I'm Hassan, a front-end developer in Cairo. I build pages and apps with HTML, CSS, JavaScript and React, and I study computer science at Modern Academy.
 
